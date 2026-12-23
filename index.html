@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Açaí direto da fábrica pra revenda | Norte Sul Açaí</title>
+  <meta name="description" content="Açaí direto da fábrica pra tua revenda, a partir de R$ 18,23 o kg (10 caixas ou mais). Prove antes de decidir. Caucaia/CE.">
+  <meta name="theme-color" content="#40093a">
+  <link rel="icon" href="./icone.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image" href="./img/janela.webp" type="image/webp">
+  <!-- primeira pintura: nunca a página crua. Liga o tema (?tema=) e a abertura antes de qualquer arquivo.
+       Com ?pronto (ou movimento reduzido, ou link com âncora) a página nasce montada. -->
+  <script>
+    (function () {
+      var r = document.documentElement;
+      r.classList.add('js');
+      var t = /[?&]tema=(uva|limao)\b/.exec(location.search);
+      if (t) r.classList.add('tema-' + t[1]);
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      var reduzido = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduzido) r.classList.add('reduzido');
+      var pronto = /[?&]pronto\b/.test(location.search) || reduzido || location.hash.length > 1;
+      if (!pronto) {
+        r.classList.add('abertura-on');
+        setTimeout(function () { if (!window.__purpa) r.classList.remove('abertura-on'); }, 4000);
+      }
+    })();
+  </script>
+  <style>html{--bloco:#40093a;--tinta:#170a1f;background:var(--bloco)}html.tema-uva{--bloco:#5e1a8c;--tinta:#12071a}body{margin:0}html:not(.assentou) *,html:not(.assentou) :before,html:not(.assentou) :after{transition:none!important}.abertura-on .hero__copo,.abertura-on .hero__extra,.abertura-on .hero__base>*{visibility:hidden}</style>
+  <script defer src="./assets/index-C0foeVTp.js"></script>
+  <link rel="stylesheet" href="./assets/style-CD2WxlJj.css">
+</head>
+<body>
+  <header class="nav">
+  <a class="nav__marca" href="#topo" aria-label="Norte Sul Açaí, início">
+    <span class="nav__selo"><img src="./img/simbolo.webp" alt=""></span>
+    <span class="nav__nome"><img src="./img/logo.webp" alt="" width="560" height="179"></span>
+  </a>
+  <nav class="nav__acoes" aria-label="Principal">
+    <a class="botao nav__cardapio" href="#cardapio">Preço</a>
+    <button class="nav__menu" type="button" aria-label="Abrir o menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__fundo" data-fecha></div>
+  <div class="menu__gaveta" role="dialog" aria-modal="true" aria-label="Menu">
+    <button class="menu__fecha" type="button" data-fecha aria-label="Fechar o menu"><span></span><span></span></button>
+    <nav class="menu__links" aria-label="Seções">
+      <a href="#cardapio">Preço</a>
+      <a href="#monte">Sabores</a>
+      <a href="#pedir">Entrega</a>
+      <a href="#franquia">A loja</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="menu__pe">
+      <a class="botao botao--acento" href="https://wa.me/5585992119023?text=Quero%20a%20tabela%20pra%20revenda" target="_blank" rel="noopener">Quero a tabela</a>
+      <p>Seg a sáb, 8h às 22h · dom, 16h às 22h</p>
+    </div>
+  </div>
+</div>
+
+  <main>
+    <section class="hero" id="topo" data-cena>
+  <div class="hero__ticker" aria-hidden="true">
+    <div class="ticker__fila">
+      <span>Direto da fábrica</span><span>Sem atravessador</span><span>Prove antes de decidir</span><span>Do Pará para o Ceará</span><span>Caixa de 5 litros</span>
+    </div>
+  </div>
+  <div class="hero__palco">
+    <h1 class="hero__nome">
+      <span class="sr">Norte Sul Açaí: açaí direto da fábrica pra tua revenda, a partir de R$ 18,23 o kg</span>
+      <!-- o nome é montado em SVG pelo motion/nome.js: cada espaço de data-nome (computador) e de data-celular quebra a linha -->
+      <span class="nome__linhas" data-nome="AÇAÍ" data-celular="AÇ AÍ"></span>
+    </h1>
+  </div>
+  <div class="hero__copo">
+    <img class="copo" src="./img/copo.webp" alt="Copo de açaí cremoso Norte Sul" width="590" height="829">
+    <button class="hero__extra extra--morango" type="button" aria-label="Pôr açaí premium no copo"><img src="./img/caixa-acai-premium.webp" alt=""></button>
+    <button class="hero__extra extra--banana" type="button" aria-label="Pôr creme de maracujá no copo"><img src="./img/caixa-maracuja.webp" alt=""></button>
+    <button class="hero__extra extra--granola" type="button" aria-label="Pôr creme de pitaya no copo"><img src="./img/caixa-pitaya.webp" alt=""></button>
+    <button class="hero__extra extra--leite" type="button" aria-label="Pôr creme de bacuri no copo"><img src="./img/caixa-bacuri.webp" alt=""></button>
+    <button class="hero__extra extra--pacoca" type="button" aria-label="Pôr creme de cupuaçu no copo"><img src="./img/caixa-cupuacu.webp" alt=""></button>
+    <button class="hero__extra extra--kiwi" type="button" aria-label="Pôr creme de ninho no copo"><img src="./img/caixa-ninho.webp" alt=""></button>
+  </div>
+  <div class="hero__base">
+    <div class="hero__lado hero__lado--esq">
+      <p class="hero__frase"><span class="linha"><span>Direto da fábrica</span></span><span class="linha"><span>pra tua revenda</span></span></p>
+      <div class="hero__botoes">
+        <a class="botao botao--acento" href="https://wa.me/5585992119023?text=Quero%20a%20tabela%20pra%20revenda" target="_blank" rel="noopener">Quero a tabela</a>
+        <a class="botao" href="#cardapio">Ver preço</a>
+      </div>
+    </div>
+    <div class="hero__lado hero__lado--dir">
+      <p class="hero__frase"><span class="linha"><span>A partir de</span></span><span class="linha"><span>R$ 18,23 o kg</span></span></p>
+      <p class="hero__hora">10 caixas ou mais · Caucaia/CE</p>
+    </div>
+  </div>
+</section>
+
+    <section class="passagem" aria-label="Açaí direto da fábrica" data-cena>
+  <div class="passagem__fixa">
+    <img class="passagem__foto" src="./img/passagem.webp" alt="Cuba cheia de açaí cremoso na loja de fábrica" loading="lazy">
+    <div class="passagem__faixa" aria-hidden="true">
+      <div class="faixa__fila"><span>Direto da fábrica</span></div>
+    </div>
+    <!-- o símbolo da marca (o copo): aparece inteiro, como um adesivo, e cresce até o corpo do copo cobrir a tela -->
+    <svg class="passagem__simbolo" viewBox="0 0 100 120" aria-hidden="true">
+      <path d="M58 30 L67 3 a4.5 4.5 0 0 1 8.6 2.6 L67 33 Z"/><path d="M12 52 C10 44 16 38 23 38 C24 30 32 25 39 28 C42 20 54 18 59 25 C66 21 76 25 77 33 C85 33 91 41 88 52 Z"/><path d="M8 50 H92 a3 3 0 0 1 3 3 v4 a3 3 0 0 1 -3 3 H8 a3 3 0 0 1 -3 -3 v-4 a3 3 0 0 1 3 -3 Z"/><path d="M13 60 H87 L79 113 a6 6 0 0 1 -6 5 H27 a6 6 0 0 1 -6 -5 Z"/>
+    </svg>
+  </div>
+</section>
+
+    <section class="manifesto" id="manifesto" data-cena>
+  <h2 class="manifesto__titulo">
+    <span class="sr">Tu tá pagando atravessador</span>
+    <span class="linha" aria-hidden="true"><span>Tu tá pagando</span></span>
+    <span class="linha" aria-hidden="true"><span><span class="picho"><span class="picho__velha">atravessador</span><span class="picho__risco"></span><span class="picho__nova"><span>corta!</span></span></span></span></span>
+  </h2>
+
+  <!-- a comanda: fita inclinada de fotos que corre sozinha, sem fim -->
+  <div class="comanda">
+    <div class="comanda__fita">
+      <p class="comanda__borda" aria-hidden="true"><span class="comanda__texto"><span>Direto da fábrica · sem atravessador · caixa de 5 litros · 4,5 kg · açaí premium · creme de ninho · cupuaçu · maracujá · pitaya · bacuri · morango · prove antes de decidir ·</span></span></p>
+      <ul class="comanda__fotos">
+        <li><img src="./img/fotos/f-saida.webp" alt="Caixas de açaí saindo da distribuidora" loading="lazy"></li>
+        <li><img src="./img/fotos/f-colher.webp" alt="Colher cheia de açaí cremoso" loading="lazy"></li>
+        <li><img src="./img/fotos/f-monta.webp" alt="Pote com açaí e cremes sendo montado" loading="lazy"></li>
+        <li><img src="./img/fotos/f-entrega.webp" alt="Caixas de açaí entrando no baú de entrega" loading="lazy"></li>
+        <li><img src="./img/fotos/f-cuba.webp" alt="Cuba de açaí na loja de fábrica" loading="lazy"></li>
+        <li><img src="./img/fotos/f-cremes.webp" alt="Cuba de creme de pitaya com maracujá" loading="lazy"></li>
+      </ul>
+      <p class="comanda__borda comanda__borda--pe" aria-hidden="true"><span class="comanda__texto"><span>Norte Sul Açaí · Caucaia/CE · entrega em Fortaleza e região · retirada na CE-090 · degustação de graça ·</span></span></p>
+    </div>
+  </div>
+
+  <div class="manifesto__textos">
+    <p class="bloco">Preço alto por kg come tua margem. Quem compra direto da fábrica corta esse custo no meio.</p>
+    <p class="bloco">Mesmo padrão em todo lote, pra teu cliente voltar. E fornecedor que não some quando tu precisa repor.</p>
+  </div>
+</section>
+
+    <section class="cardapio" id="cardapio">
+  <div class="cardapio__topo">
+    <h2 class="titulo">Escolhe o pedido</h2>
+    <p class="cardapio__sub">Caixa de 5 litros, com 4,5 kg. Com 10 caixas ou mais, o açaí premium sai a R$ 18,23 o kg.</p>
+  </div>
+  <div class="tamanhos">
+    <a class="tamanho" href="https://wa.me/5585992119023?text=Quero%20a%20tabela%20pra%20revenda" target="_blank" rel="noopener" style="--alt: 0.6">
+      <span class="tamanho__copo"><img src="./img/copo.webp" alt="" loading="lazy"></span>
+      <span class="tamanho__ml"><b>1</b>prova</span>
+      <span class="tamanho__preco">De graça</span>
+      <span class="tamanho__nota">Degustação na tua loja</span>
+    </a>
+    <a class="tamanho" href="https://wa.me/5585992119023?text=Quero%20a%20tabela%20pra%20revenda" target="_blank" rel="noopener" style="--alt: 0.5">
+      <span class="tamanho__copo"><img src="./img/caixa-acai-premium.webp" alt="" loading="lazy"></span>
+      <span class="tamanho__ml"><b>1</b>caixa</span>
+      <span class="tamanho__preco">5 litros</span>
+      <span class="tamanho__nota">Pra começar</span>
+    </a>
+    <a class="tamanho" href="https://wa.me/5585992119023?text=Quero%20a%20tabela%20pra%20revenda" target="_blank" rel="noopener" style="--alt: 0.64">
+      <span class="tamanho__copo"><img src="./img/caixa-acai-premium.webp" alt="" loading="lazy"></span>
+      <span class="tamanho__ml"><b>6</b>caixas</span>
+      <span class="tamanho__preco">30 litros</span>
+      <span class="tamanho__nota">Frete grátis até 15 km</span>
+    </a>
+    <a class="tamanho tamanho--destaque" href="https://wa.me/5585992119023?text=Quero%20a%20tabela%20pra%20revenda" target="_blank" rel="noopener" style="--alt: 0.78">
+      <span class="tamanho__selo" aria-hidden="true"><span>Melhor<br>preço</span></span>
+      <span class="tamanho__copo"><img src="./img/caixa-acai-premium.webp" alt="" loading="lazy"></span>
+      <span class="tamanho__ml"><b>10</b>caixas</span>
+      <span class="tamanho__preco">R$ 18,23 o kg</span>
+      <span class="tamanho__nota">Preço de revenda</span>
+    </a>
+  </div>
+  <div class="bases">
+    <span class="bases__rotulo">Açaí</span>
+    <ul class="bases__lista">
+      <li>Premium</li><li>Premium plus</li><li>Zero açúcar</li>
+    </ul>
+  </div>
+</section>
+
+    <section class="monte" id="monte">
+  <div class="monte__topo">
+    <h2 class="titulo monte__titulo">
+      <span class="sr">Sete cremes do mesmo fornecedor</span>
+      <span aria-hidden="true"><span class="picho"><span class="picho__velha">Dois</span><span class="picho__risco"></span><span class="picho__nova"><span>sete</span></span></span> cremes<br>do mesmo fornecedor</span>
+    </h2>
+    <p class="cardapio__sub">Ninho, cupuaçu, maracujá, pitaya, marapitaya, bacuri e morango.</p>
+  </div>
+  <div class="figurinhas" aria-label="Linha de caixas">
+    <ul class="figurinhas__fila" data-sentido="-1">
+      <li><img src="./img/caixa-acai-premium.webp" alt=""><span>Açaí premium</span></li>
+      <li><img src="./img/caixa-ninho.webp" alt=""><span>Creme de ninho</span></li>
+      <li><img src="./img/caixa-pitaya.webp" alt=""><span>Creme de pitaya</span></li>
+      <li><img src="./img/caixa-maracuja.webp" alt=""><span>Creme de maracujá</span></li>
+      <li><img src="./img/caixa-cupuacu.webp" alt=""><span>Creme de cupuaçu</span></li>
+      <li><img src="./img/caixa-bacuri.webp" alt=""><span>Creme de bacuri</span></li>
+    </ul>
+    <ul class="figurinhas__fila" data-sentido="1">
+      <li><img src="./img/caixa-marapitaya.webp" alt=""><span>Creme de marapitaya</span></li>
+      <li><img src="./img/caixa-bacuri.webp" alt=""><span>Creme de bacuri</span></li>
+      <li><img src="./img/caixa-maracuja.webp" alt=""><span>Creme de maracujá</span></li>
+      <li><img src="./img/caixa-acai-premium.webp" alt=""><span>Açaí premium</span></li>
+      <li><img src="./img/caixa-ninho.webp" alt=""><span>Creme de ninho</span></li>
+      <li><img src="./img/caixa-pitaya.webp" alt=""><span>Creme de pitaya</span></li>
+    </ul>
+  </div>
+</section>
+
+    <section class="delivery" id="pedir">
+  <div class="delivery__grade">
+    <div class="delivery__texto">
+      <h2 class="titulo delivery__titulo">Pede que a gente leva</h2>
+      <p class="delivery__sub">Pede pelo WhatsApp e recebe na tua loja, em Fortaleza e região. Ou retira na CE-090, 600 – Itambé, em Caucaia.</p>
+      <ul class="delivery__fatos">
+        <li><b>No mesmo dia</b><span>pedido até 11h20, de segunda a sexta</span></li>
+        <li><b>Frete grátis</b><span>até 5 km, sem pedido mínimo</span></li>
+        <li><b>Pix, cartão, boleto</b><span>do jeito que for melhor pra ti</span></li>
+      </ul>
+      <div class="delivery__botoes">
+        <a class="botao botao--acento" href="https://wa.me/5585992119023?text=Quero%20a%20tabela%20pra%20revenda" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+        <a class="botao" href="https://www.google.com/maps/search/?api=1&query=A%C3%A7a%C3%AD%20Norte%20Sul%2C%20CE-090%2C%20600%2C%20Itamb%C3%A9%2C%20Caucaia%20-%20CE" target="_blank" rel="noopener">Como chegar</a>
+      </div>
+    </div>
+    <div class="celular" aria-hidden="true">
+      <div class="celular__corpo">
+        <div class="celular__tela">
+          <div class="app__topo"><span class="app__marca">Pedido</span><span class="app__sacola">10</span></div>
+          <p class="app__titulo">Monte o teu</p>
+          <div class="app__copo"><img src="./img/caixa-acai-premium.webp" alt="" loading="lazy"></div>
+          <div class="app__tamanhos"><span>1</span><span>6</span><span class="ativo">10</span><span>20</span></div>
+          <p class="app__rotulo">Sabores <em>exemplo</em></p>
+          <div class="app__chips">
+            <span class="chip" data-i="0">Açaí</span><span class="chip" data-i="1">Ninho</span><span class="chip" data-i="2">Cupuaçu</span><span class="chip">Pitaya</span><span class="chip">Bacuri</span><span class="chip">Morango</span>
+          </div>
+          <div class="app__pe"><span class="app__total">10 caixas</span><span class="app__pedir">Pedir</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="franquia" id="franquia">
+  <div class="franquia__cartao">
+    <div class="franquia__texto">
+      <h2 class="titulo">Vem ver de perto</h2>
+      <p class="franquia__sub">Distribuidora e loja de fábrica na beira da CE-090, em Caucaia. Vem conhecer o açaí antes de fechar pedido.</p>
+      <dl class="franquia__numeros">
+        <div><dt>Segunda a sábado</dt><dd>8h às 22h</dd></div>
+        <div><dt>Domingo</dt><dd>16h às 22h</dd></div>
+        <div><dt>Endereço</dt><dd>CE-090, 600</dd></div>
+      </dl>
+      <a class="botao" href="https://www.google.com/maps/search/?api=1&query=A%C3%A7a%C3%AD%20Norte%20Sul%2C%20CE-090%2C%20600%2C%20Itamb%C3%A9%2C%20Caucaia%20-%20CE" target="_blank" rel="noopener">Como chegar</a>
+    </div>
+    <div class="franquia__foto"><img src="./img/fachada.webp" alt="Frente da loja de fábrica da Norte Sul, com o painel das caixas" loading="lazy"></div>
+    <p class="franquia__picho" aria-hidden="true">Da fábrica</p>
+  </div>
+</section>
+
+    <section class="fecho" id="contato" data-fecho>
+  <h2 class="fecho__titulo"><span class="linha"><span>Pronto pra comprar</span></span><span class="linha"><span>direto da fábrica?</span></span></h2>
+  <div class="fecho__botoes">
+    <a class="botao botao--acento" href="https://wa.me/5585992119023?text=Quero%20a%20tabela%20pra%20revenda" target="_blank" rel="noopener">Falar no WhatsApp</a>
+    <a class="botao" href="#cardapio">Ver preço</a>
+  </div>
+</section>
+<footer class="rodape">
+  <div class="rodape__topo">
+    <div class="rodape__col">
+      <h3>Horário</h3>
+      <p>Segunda a sábado, 8h às 22h<br>Domingo, 16h às 22h</p>
+    </div>
+    <div class="rodape__col">
+      <h3>Contato</h3>
+      <p><a href="https://wa.me/5585992119023?text=Quero%20a%20tabela%20pra%20revenda" target="_blank" rel="noopener">(85) 99211-9023</a><br>CE-090, 600 – Itambé<br>Caucaia/CE</p>
+    </div>
+    <div class="rodape__col">
+      <h3>Siga</h3>
+      <ul class="rodape__redes">
+        <li><a href="https://www.instagram.com/acainortesul_fabrica/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" class="cheio"/></svg></a></li>
+        <li><a href="https://wa.me/5585992119023?text=Quero%20a%20tabela%20pra%20revenda" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.8z"/><path d="M9 9.5c.3 2.2 2.3 4.3 5 5l1.2-1.4-2-1-1 .8c-1-.5-1.8-1.3-2.2-2.2l.8-1-1-2z" class="cheio"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="rodape__col">
+      <h3>Navegar</h3>
+      <p><a href="#cardapio">Preço</a><br><a href="#monte">Sabores</a><br><a href="#franquia">A loja</a></p>
+    </div>
+  </div>
+  <div class="rodape__palco">
+    <p class="rodape__nome" aria-hidden="true">Açaí</p>
+    <img class="rodape__copo" src="./img/copo.webp" alt="" loading="lazy">
+  </div>
+  <div class="rodape__base">
+    <span>© 2026 Norte Sul Açaí</span>
+    <span>Açaí direto da fábrica</span>
+  </div>
+</footer>
+
+  </main>
+</body>
+</html>
